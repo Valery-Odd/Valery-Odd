@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="180" viewBox="0 0 920 180" role="img" aria-label="Valery-Odd — DevOps Engineer">
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#223347"/></pattern></defs>
+<rect width="920" height="180" rx="14" fill="#0c1624"/>
+<rect x="460" y="12" width="448" height="156" fill="url(#grid)"/>
+<g font-family="monospace">
+<text x="34" y="42" font-size="16" fill="#59e1be">$ whoami</text>
+<text x="32" y="104" font-size="52" font-weight="bold" fill="#f3f8ff">Valery-Odd<tspan fill="#59e1be">_</tspan></text>
+<text x="35" y="144" font-size="21" fill="#adbed7">DevOps Engineer</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#5688dc" stroke-width="3" d="M460 128L510 122 540 132 590 96 650 104 690 80 730 114 780 108 820 130 880 106"/>
+<path stroke="#59e1be" stroke-width="4" d="M460 92H510L532 66 553 94H594L613 114 641 36 663 92H730L754 72 780 92H832L852 58H880"/>
+</g><circle cx="880" cy="58" r="6" fill="#59e1be"/></svg>
