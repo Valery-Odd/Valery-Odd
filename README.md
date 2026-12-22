@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/header.svg" alt="Valery-Odd · DevOps Engineer">
+<img width="100%" src="./assets/header.svg" alt="Valery-Odd · PROD DOWN — пользователь заметил сбой на 57 секунд раньше мониторинга">
 
 ## Привет, я Валерий 👋
 
